@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Premium personal portfolio of Pratham Tejani, a developer focused on Python, Java, JavaScript, Node.js, React, databases, and practical problem solving.">
+  <meta name="keywords"
+    content="Pratham Tejani, portfolio, developer, Python, Java, JavaScript, React, Node.js, GitHub">
+  <meta name="author" content="Pratham Tejani">
+  <meta name="theme-color" content="#070812">
+  <meta property="og:title" content="Pratham Tejani | Developer Portfolio">
+  <meta property="og:description"
+    content="Projects, skills, GitHub activity, education, certifications, achievements, and contact details for Pratham Tejani.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/profile-placeholder.svg">
+  <meta property="og:url" content="https://github.com/PRATHAMTEJANI">
+  <title>Pratham Tejani | Premium Developer Portfolio</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="preloader" aria-label="Loading portfolio">
+    <div class="loader-ring"></div>
+    <p>Loading Pratham's portfolio</p>
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-outline" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Pratham Tejani home">
+        <span class="brand-mark">PT</span>
+        <span>Pratham Tejani</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Toggle light and dark theme">
+        <span class="theme-icon">☾</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="shape shape-one"></span>
+        <span class="shape shape-two"></span>
+        <span class="shape shape-three"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Developer Portfolio • Open to internships and placement opportunities</p>
+          <h1 id="hero-title">Pratham Tejani</h1>
+          <p class="hero-subtitle">I build <span class="typing-text" aria-live="polite"></span></p>
+          <p class="hero-summary">
+            Computer science learner and hands-on developer building practical projects across Python, Java,
+            JavaScript, Node.js, React, HTML, CSS, databases, and automation workflows.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary magnetic" href="assets/cvpratham.pdf" download>
+              <span>Download cv</span>
+            </a>
+            <a class="btn btn-secondary magnetic" href="#contact">
+              <span>Contact Me</span>
+            </a>
+          </div>
+          <div class="social-row" aria-label="Social links">
+            <a href="https://github.com/PRATHAMTEJANI" target="_blank" rel="noopener" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 5.4 18.3 5.7 18.3 5.7c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.2.9 2.3v3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/pratham-tejani-b76840328" target="_blank" rel="noopener"
+              aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20.5 3h-17A.5.5 0 0 0 3 3.5v17c0 .3.2.5.5.5h17c.3 0 .5-.2.5-.5v-17a.5.5 0 0 0-.5-.5ZM8.4 18.5H5.9V10h2.5v8.5ZM7.1 8.8a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11.4 9.7H16v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1-1.6 2.1v4.2h-2.5V10H13v1.2c.4-.8 1.4-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1v4.6Z" />
+              </svg>
+            </a>
+            <a href="mailto:arjuntejani369@gmail.com" aria-label="Email Pratham">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm8 8 8-5.2V7l-8 5.2L4 7v.8L12 13Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="profile-card tilt-card">
+            <img src="assets/images/pratham.png" alt="Professional profile placeholder for Pratham Tejani"
+              loading="eager">
+            <div class="status-pill"><span></span> Available for opportunities</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Focused on useful software, strong fundamentals, and continuous shipping.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="glass-panel reveal">
+            <h3>Biography</h3>
+            <p>
+              Pratham Tejani is a developer building a practical foundation through public GitHub projects,
+              programming practice, full-stack experiments, and automation utilities. His public repositories
+              show active learning across Python, Java, C, C++, JavaScript, HTML, CSS, Node.js, EJS, and React.
+            </p>
+            <p>
+              Career objective: contribute to engineering teams through clean implementation, fast learning,
+              strong debugging discipline, and a product-minded approach to building reliable user experiences.
+            </p>
+          </article>
+          <div class="quick-facts reveal">
+            <div class="fact-card"><span data-counter="49">0</span>
+              <p>Public repositories</p>
+            </div>
+            <div class="fact-card"><span data-counter="8">0</span>
+              <p>Core technologies</p>
+            </div>
+            <div class="fact-card"><span data-counter="2024">0</span>
+              <p>GitHub start year</p>
+            </div>
+            <div class="fact-card"><span data-counter="1">0</span>
+              <p>Public repo star</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">A balanced stack for frontend, backend, databases, and programming fundamentals.</h2>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience Timeline</p>
+          <h2 id="experience-title">Learning in public through projects, internships, college work, and open source.
+          </h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">2026</p>
+            <h3>CodeAlpha Tasks</h3>
+            <p>Public Python project activity suggests internship or task-based learning work. Replace this with the
+              official internship title and dates if applicable.</p>
+            <!-- TODO: Confirm CodeAlpha internship/task details from certificate or LinkedIn once publicly available. -->
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">2025 - Present</p>
+            <h3>Full-Stack Practice</h3>
+            <p>Built Node.js, EJS, React, MongoDB, HTML/CSS/JS, and Python projects including notes, news, routing,
+              forms, scraping, and API connectivity experiments.</p>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">College</p>
+            <h3>Academic Development</h3>
+            <p>Focused on programming fundamentals, algorithms, Java, C/C++, Python practice, and college activity
+              reporting systems.</p>
+            <!-- TODO: Replace with verified college name, degree, semester, and CGPA. -->
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">Open Source</p>
+            <h3>Public GitHub Portfolio</h3>
+            <p>Maintains 49 public repositories with visible progress across multiple languages and problem domains.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">GitHub repositories transformed into a searchable project gallery.</h2>
+        </div>
+        <div class="project-toolbar reveal">
+          <label class="search-box">
+            <span>Search projects</span>
+            <input id="projectSearch" type="search" placeholder="Search by name, language, or description">
+          </label>
+          <div class="filter-group" id="projectFilters" aria-label="Project filters"></div>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="github" aria-labelledby="github-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">GitHub Statistics</p>
+          <h2 id="github-title">A public learning trail across 49 repositories.</h2>
+        </div>
+        <div class="github-grid">
+          <article class="glass-panel stats-panel reveal">
+            <div class="stats-list">
+              <div><span data-counter="49">0</span>
+                <p>Public repos</p>
+              </div>
+              <div><span data-counter="0">0</span>
+                <p>Followers</p>
+              </div>
+              <div><span data-counter="0">0</span>
+                <p>Following</p>
+              </div>
+              <div><span data-counter="2026">0</span>
+                <p>Last profile update</p>
+              </div>
+            </div>
+            <a class="btn btn-primary" href="https://github.com/PRATHAMTEJANI" target="_blank" rel="noopener">View
+              GitHub Profile</a>
+          </article>
+          <article class="glass-panel reveal">
+            <h3>Language Mix</h3>
+            <div class="language-list" id="languageList"></div>
+          </article>
+          <!-- <article class="glass-panel contribution-card reveal">
+            <h3>Contribution Graph</h3>
+            <div class="contribution-grid" aria-label="Contribution graph placeholder"></div>
+            <p class="muted">Placeholder visualization. Connect GitHub's contribution SVG or API when publishing with a
+              backend/build step.</p>
+          </article> -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">Academic foundation and self-directed engineering practice.</h2>
+        </div>
+        <div class="card-grid">
+          <article class="info-card reveal">
+            <span class="card-icon">ED</span>
+            <h3>Computer Science / IT Program</h3>
+            <p>Public LinkedIn details were not accessible due to LinkedIn auth wall. Replace this card with verified
+              college, degree, dates, and academic score.</p>
+            <!-- TODO: Replace with verified education details from LinkedIn/resume. -->
+          </article>
+          <article class="info-card reveal">
+            <span class="card-icon">CS</span>
+            <h3>Programming Fundamentals</h3>
+            <p>Visible GitHub work includes C, C++, Java, Python, algorithms, file handling, JDBC learning, and
+              practical problem-solving repositories.</p>
+          </article>
+          <article class="info-card reveal">
+            <span class="card-icon">WEB</span>
+            <h3>Web Development Track</h3>
+            <p>Projects show practice with HTML, CSS, JavaScript, Node.js, EJS, MongoDB, React concepts, routing, forms,
+              and deployment experiments.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications" aria-labelledby="certifications-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Certifications</p>
+          <h2 id="certifications-title">Badges ready for verified certificates.</h2>
+
+        </div>
+        <div class="card-grid">
+          <article class="info-card reveal">
+            <span class="badge">Placeholder</span>
+            <h3>Python / Development Certification</h3>
+            <p>Add issuer, certificate ID, and completion date after verification.</p>
+            <!-- TODO: Replace with real certificate data. -->
+            <a class="btn btn-primary magnetic" href="assets/images/_Python .pdf" download>
+              <span>certificate</span>
+            </a>
+          </article>
+          <article class="info-card reveal">
+            <span class="badge">Placeholder</span>
+            <h3>Web Development Certification</h3>
+            <p>Add course provider, skills covered, and credential link.</p>
+            <!-- TODO: Replace with real certificate data. -->
+            <a class="btn btn-primary magnetic" href="assets/images/Internship Certificate.pdf" download>
+              <span>certificate</span>
+            </a>
+          </article>
+          <article class="info-card reveal">
+            <span class="badge">Placeholder</span>
+            <h3>Microsoft one day workshop remote</h3>
+            <p>workshop for microsoft student ambasaddor certificate.</p>
+            <!-- TODO: Replace with real internship or training certificate data. -->
+            <a class="btn btn-primary magnetic" href="assets/MICRO D365.pdf" download>
+              <span>certificate</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Achievements</p>
+          <h2 id="achievements-title">Momentum built through consistent practice and public projects.</h2>
+        </div>
+        <div class="achievement-row">
+          <article class="achievement-card reveal"><span data-counter="49">0</span>
+            <p>Public repositories shipped</p>
+          </article>
+          <article class="achievement-card reveal"><span data-counter="10">0</span>
+            <p>Languages and frameworks explored</p>
+          </article>
+          <article class="achievement-card reveal"><span data-counter="2">0</span>
+            <p>Live demo links found</p>
+          </article>
+          <article class="achievement-card reveal"><span data-counter="2026">0</span>
+            <p>Most recent public activity year</p>
+          </article>
+          <article class="achievement-card reveal"><span data-counter="1">0</span>
+            <p>Leetcode 50 days batch</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's build something that feels sharp, useful, and ready for real users.</h2>
+          <p class="muted">Use the form to send a message to my email inbox. If the mail service asks for first-time
+            activation, check inbox or spam once.</p>
+        </div>
+        <form class="contact-form glass-panel reveal" id="contactForm"
+          action="https://formsubmit.co/arjuntejani369@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New portfolio message for Pratham Tejani">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="visually-hidden">
+          <label>Name<input type="text" name="name" required minlength="2" placeholder="Your name"></label>
+          <label>Email<input type="email" name="email" required placeholder="you@example.com"></label>
+          <label>Message<textarea name="message" required minlength="10"
+              placeholder="Tell me about the opportunity"></textarea></label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <a class="mail-fallback" id="mailFallback"
+            href="mailto:arjuntejani369@gmail.com?subject=Portfolio%20Contact%20Message">Mail not working? Send
+            directly</a>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+        <aside class="contact-side reveal">
+          <div class="contact-card">
+            <h3>Social</h3>
+            <a href="https://github.com/PRATHAMTEJANI" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/pratham-tejani-b76840328" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <div class="contact-card">
+            <h3>Direct</h3>
+            <p>Email: arjuntejani369@gmail.com</p>
+            <p>Phone: +91 9316344947</p>
+            <p>Location: Gujarat, India</p>
+            <!-- TODO: Replace phone and location with verified public details. -->
+          </div>
+          <div className="summary">
+            <h2>About Me</h2>
+
+            <p>
+              I'm Pratham Tejani, a Computer Engineering student and Full Stack
+              Developer passionate about creating responsive web applications using
+              React, JavaScript, Node.js, Express.js, MongoDB, Python, and Java.
+              I enjoy solving real-world problems through code and continuously
+              learning new technologies to become a better software engineer.
+            </p>
+          </div>
+
+          <div className="quote">
+            <h2>"Don't add Semicolon, be a Python."</h2>
+          </div>
+
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><span class="brand-mark">PT</span><span>Pratham Tejani</span></a>
+        <p>Premium portfolio built with HTML5, CSS3, and vanilla JavaScript.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/PRATHAMTEJANI" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/pratham-tejani-b76840328" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/resume.pdf" download>Resume</a>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Pratham Tejani. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+
+</html>
